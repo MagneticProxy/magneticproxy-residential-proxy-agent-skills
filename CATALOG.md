@@ -1,8 +1,8 @@
-# Magnetic Proxy skills
+# MagneticProxy skills
 
 Primary product skill:
 
-- `magneticproxy` - operate the current account by browser/computer use when available; configure Chrome or a proxy client and verify the real route. No MCP is assumed.
+- `magneticproxy` - operate the current account by browser/computer use when available; configure Chrome or a proxy client and verify the real route. Check the current product guidance for optional AI-agent access.
 
 Existing companion workflows:
 
@@ -14,8 +14,8 @@ Install `magneticproxy` first for product use. Companion skills remain available
 
 ## Published business workflows
 
-- [Competitor Price Monitoring by Country with Magnetic Proxy](https://github.com/MagneticProxy/magneticproxy-competitor-price-monitoring-skill)
-- [Amazon Product Research and Price Comparison with Magnetic Proxy](https://github.com/MagneticProxy/magneticproxy-amazon-product-research-skill)
-- [Shopify Price and Stock Monitoring with Magnetic Proxy](https://github.com/MagneticProxy/magneticproxy-shopify-storefront-monitoring-skill)
-- [Ad Verification by Country and Landing Page QA with Magnetic Proxy](https://github.com/MagneticProxy/magneticproxy-ad-verification-by-country-skill)
+- [Competitor Price Monitoring by Country with MagneticProxy](https://github.com/MagneticProxy/magneticproxy-competitor-price-monitoring-skill)
+- [Amazon Product Research and Price Comparison with MagneticProxy](https://github.com/MagneticProxy/magneticproxy-amazon-product-research-skill)
+- [Shopify Price and Stock Monitoring with MagneticProxy](https://github.com/MagneticProxy/magneticproxy-shopify-storefront-monitoring-skill)
+- [Ad Verification by Country and Landing Page QA with MagneticProxy](https://github.com/MagneticProxy/magneticproxy-ad-verification-by-country-skill)
 - [AliExpress Supplier Research and Shipping Cost Comparison](https://github.com/MagneticProxy/magneticproxy-aliexpress-supplier-research-skill)

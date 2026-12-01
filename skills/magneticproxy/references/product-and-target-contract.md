@@ -8,6 +8,12 @@ MagneticProxy provides authenticated residential proxy transport, geographic rou
 
 Choose the Capsule that matches the permitted workflow. General Purpose is suitable for small validation pilots; Web Scraping is intended for sustained structured collection; Price Monitoring is intended for repeated catalog observations. Do not purchase, change, or top up a plan without explicit authorization.
 
+## AI-agent access
+
+MagneticProxy publishes an [AI assistant and MCP access addendum](https://www.magneticproxy.com/mcp-terms). To determine availability, use the official guidance visible in the user's authorized [production account](https://app.magneticproxy.com/). The addendum and a preview guide do not establish availability for that account. If the official setup guide is absent, or the client cannot establish an authorized connection, continue with the browser or proxy client.
+
+When official setup is available, let the user authenticate in the product’s authorization flow. Keep secrets out of chat and start with a read-only account, usage or profile check supported by the connected client's current tools. Treat profile changes, purchases and other account mutations as separate from connecting a client. A tool response or saved profile does not establish a working proxy route. Verify the exit from the client that will use it before drawing any geographic conclusion.
+
 ## Target restrictions
 
 - LinkedIn is documented as blocked across the infrastructure.
