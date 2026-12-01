@@ -7,7 +7,7 @@ The primary [magneticproxy skill](skills/magneticproxy/SKILL.md) guides setup in
 Use it to set up [MagneticProxy](https://www.magneticproxy.com/) in a browser or client, check where traffic actually exits, and troubleshoot the connection. The skill supplies instructions; the agent still needs compatible browser tools and access to your authenticated account.
 
 
-For AI-agent connections, check availability in the authorized production account. See the [AI-agent access guidance](skills/magneticproxy/references/product-and-target-contract.md#ai-agent-access).
+The optional [official MCP setup](https://app.magneticproxy.com/#/proxy-school/connect-ai-agent) covers account usage and connection-profile management in compatible AI clients. Start with **Use with MCP** in **My Proxies** and authorize the client separately. Verify the actual exit in the browser or proxy client.
 
 ## Included in use-case onboarding
 

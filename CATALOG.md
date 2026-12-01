@@ -2,7 +2,7 @@
 
 Primary product skill:
 
-- `magneticproxy` - operate the current account by browser/computer use when available; configure Chrome or a proxy client and verify the real route. Check the current product guidance for optional AI-agent access.
+- `magneticproxy` - operate the current account by browser/computer use when available; configure Chrome or a proxy client and verify the real route. Use the optional official MCP for authorized account and profile tasks when supported.
 
 Existing companion workflows:
 

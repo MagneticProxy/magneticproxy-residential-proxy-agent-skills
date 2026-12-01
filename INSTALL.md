@@ -17,4 +17,4 @@ Starter request: `Use MagneticProxy to set up my Chrome profile for Spain, verif
 
 Each `agents/openai.yaml` file provides optional display and starter-prompt metadata. It is not required by the skill logic and can be ignored by Claude, GLM, DeepSeek, custom agents, and other compatible harnesses.
 
-Browser and proxy-client workflows operate independently of MCP. See [COMPATIBILITY.md](COMPATIBILITY.md) for agent requirements, and check the official product guidance for AI-agent access.
+Browser and proxy-client workflows operate independently of MCP. For optional MCP setup, see the [official Proxy School lesson](https://app.magneticproxy.com/#/proxy-school/connect-ai-agent). Installing this skill does not configure or authorize that connection. See [COMPATIBILITY.md](COMPATIBILITY.md) for agent requirements.

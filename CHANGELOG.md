@@ -1,5 +1,10 @@
 # Changes
 
+## 2026-12-01 Official MCP account and profile guidance
+
+- Add the observed production setup path, compatible client guidance and a read-only first check.
+- Keep profile previews, payments and actual route verification as distinct steps. See the [production UI review](qa/2026-12-01-mcp/README.md).
+
 ## 2026-11-03 Integrated product onboarding
 
 - See the [onboarding installation QA](qa/2026-11-03/README.md) for exercised paths and limits.

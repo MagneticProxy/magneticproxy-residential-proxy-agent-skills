@@ -1,6 +1,6 @@
 ---
 name: magneticproxy
-description: Use MagneticProxy from its current account interface with browser or computer use. Choose a Capsule, location and session; configure the Chrome extension or a proxy client; verify the real exit and permitted destination; and explain Proxy School when needed. Use for product account setup, route verification and troubleshooting.
+description: Use MagneticProxy from its current account interface with browser or computer use. Choose a Capsule, location and session; configure the Chrome extension or a proxy client; verify the real exit and permitted destination; and explain Proxy School when needed. Use for product setup, live route verification and troubleshooting, including documented optional MCP account and profile management.
 license: MIT
 metadata:
   author: MagneticProxy
@@ -13,7 +13,7 @@ Help the user get a working, observed proxy route. The product supplies resident
 
 ## Choose the path
 
-- For a requested AI-agent connection, read [the product and target contract](references/product-and-target-contract.md). Use MCP only when official setup guidance is available for the user's production account and the host is connected and authorized. Otherwise use the browser or proxy client.
+- For requested MCP account or profile work, read [the product and target contract](references/product-and-target-contract.md). Check **Use with MCP** in **My Proxies** and start with a read-only connection check. Use the browser or proxy client to verify live traffic.
 
 - For a Chrome browsing task, read [browser-extension.md](references/browser-extension.md). This includes the useful setup and diagnosis from the MagneticProxy Browser handoff.
 - For Requests, Playwright, Scrapy or another proxy client, read [client-setup.md](references/client-setup.md) and [routing-and-protocols.md](references/routing-and-protocols.md). The local `scripts/build_proxy_config.py` builds a password-free configuration.
