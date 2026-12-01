@@ -11,10 +11,13 @@ Choose the Capsule that matches the permitted workflow. General Purpose is suita
 ## Target restrictions
 
 - LinkedIn is documented as blocked across the infrastructure.
-- Current general documentation declares X, Meta/Facebook and Instagram blocked, while the public social Capsule makes different access claims. Treat this as an unresolved product contradiction. Do not promise access or suggest switching Capsules to evade the documented restriction; request a Product clarification for the specific Capsule and destination before writing a workflow around them.
+- In the [official documentation](https://www.magneticproxy.com/documentation) checked on **2026-12-01**, access to Instagram, Facebook and X depends on the Capsule; those platforms are listed as available with Social Media – Management and Social Media – Management & Scraping. The [social Capsule page](https://www.magneticproxy.com/capsules/social-media-management-scraping) agrees. This resolves the earlier public-documentation contradiction; the exact date of the clarification is not published.
+- This is documented product eligibility, not a verified route, account entitlement or permission from the destination. Inspect the current authorized account and Capsule, and obtain any required target access rights before a bounded live check. Do not promise access on other Capsules or treat a successful connection as permission to automate or collect data.
 - Government/public-sector targets, some email providers, jurisdictions, and ports may be restricted.
 
 Treat a documented restriction as terminal. Do not suggest alternate domains, endpoints, Capsules, or routing tricks to evade it.
+
+Choosing an appropriate documented Capsule before a permitted task is different from switching after a denial. On CAPTCHA, login/access restrictions or a target block, stop that observation rather than rotating identities or changing Capsules to continue. No new authenticated target-access test was performed in this documentation review.
 
 ## Validation rule
 

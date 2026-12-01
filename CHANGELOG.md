@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-01 Social-target documentation alignment (review candidate)
+
+- Replace the outdated public-documentation contradiction with the official Capsule-specific social-target eligibility, preserving LinkedIn's block.
+- Keep account entitlement, target permission and actual route verification separate; stop on denial rather than switching Capsules to continue.
+- No product route or destination test was performed. See [maintenance QA](qa/2026-12-01/README.md).
+
 ## 2026-11-03 Integrated product onboarding
 
 - See the [onboarding installation QA](qa/2026-11-03/README.md) for exercised paths and limits.
